@@ -6,6 +6,14 @@
   "description": "DSH-LPMS (LLM Preservation Memory System): a lightweight, file-based core memory preservation plugin for DeepSeek Harness.",
   "license": "MIT",
   "author": "UFOILY",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/UFOILY/dsh-lpms.git"
+  },
+  "homepage": "https://github.com/UFOILY/dsh-lpms#readme",
+  "bugs": {
+    "url": "https://github.com/UFOILY/dsh-lpms/issues"
+  },
   "engines": {
     "node": ">=20"
   },
