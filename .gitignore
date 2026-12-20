@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build output: build/ is committed (needed to install the bundle directly);
+# only local bundler output is ignored.
+dist/
+
+# Legacy reference archive (moved old code; contains personal paths — never commit)
+Old/
+
+# Runtime data: real memory, logs, archives, transaction state (never commit)
+Sessions/
+Log.txt
+
+# Local config / secrets
+.env
+.env.*
+*.local.json
+
+# Logs and OS noise
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+# dsh-lpms bundle: inserts the LPMS host plugin (tools, commands, prompt
+# injection, and the /lpms/api/* endpoints used by the right-sidebar page).
+- insert:
+    - id: dsh-lpms
+      name: dsh-lpms
+      config: {}

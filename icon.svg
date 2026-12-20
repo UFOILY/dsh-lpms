@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="LPMS">
+  <rect x="8" y="6" width="48" height="52" rx="10" fill="#2b6cb0"/>
+  <rect x="18" y="16" width="28" height="32" rx="5" fill="#eaf2fb"/>
+  <path d="M24 26h16M24 32h16M24 38h10" stroke="#2b6cb0" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="43" cy="43" r="4" fill="#f6ad55"/>
+</svg>

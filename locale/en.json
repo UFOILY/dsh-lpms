@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LPMS memory",
+    "description": "Right-sidebar page for the LPMS core memory: read this session's Note.txt, and when a human merge is pending, edit and submit it."
+  }
+}
