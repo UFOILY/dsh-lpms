@@ -287,7 +287,7 @@ There is no automatic snapshot of `Note.txt` for normal (non-HITL) transactions.
 - Source: `src/*.ts` compiled with `tsc` to `build/`; client side: `client/index.js` (plain JS, loaded through DSH's client module loader).
 - `npm run typecheck` and `npm run build` run `tsc`.
 - The implementation contract is in [AGENTS.md](AGENTS.md) (English) and [AGENTS.zh-CN.md](AGENTS.zh-CN.md) (Chinese).
-- Tests during development used isolated `LPMS_HOME` directories with fake data; no test suite is committed yet.
+- The test suite lives in `tests/` and runs with `npm test` (it rebuilds `build/` first). Tests use isolated `LPMS_HOME` directories and fake host contexts, so they never touch real memory data.
 
 ## License
 

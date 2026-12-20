@@ -287,7 +287,7 @@ $???<内容>                  新记忆；增分区时为新的分区名
 - 源码：`src/*.ts`，用 `tsc` 编译到 `build/`；客户端：`client/index.js`（纯 JS，通过 DSH 客户端模块加载器加载）。
 - `npm run typecheck` 与 `npm run build` 都调用 `tsc`。
 - 实现契约见 [AGENTS.md](AGENTS.md)（英文）与 [AGENTS.zh-CN.md](AGENTS.zh-CN.md)（中文）。
-- 开发期测试使用隔离的 `LPMS_HOME` 目录和假数据；测试套件尚未提交进仓库。
+- 测试套件在 `tests/` 下，用 `npm test` 运行（会先重新 build）。测试使用隔离的 `LPMS_HOME` 目录和假宿主上下文，不会触碰真实记忆数据。
 
 ## 许可
 

@@ -29,7 +29,9 @@
   ],
   "scripts": {
     "typecheck": "tsc -p tsconfig.json --noEmit",
-    "build": "tsc -p tsconfig.json"
+    "build": "tsc -p tsconfig.json",
+    "pretest": "npm run build",
+    "test": "node tests/run-all.mjs"
   },
   "dsh": {
     "bundle": {
